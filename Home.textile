@@ -13,4 +13,9 @@ Android SDK エミュレータで 「Open HAX device failed」エラーが発生
 13:36	Emulator: failed to initialize HAX: Invalid argument
 
 対応
+SDK　Managerで　HAXMのインストールは「not compatible with windows」といメッセージがあるため、ダウンロードできないそうです。
+下記のページから、
+https://software.intel.com/en-us/articles/intel-hardware-accelerated-execution-manager-intel-haxm
+haxm-windows_v7_0_0.zip (7.0.0)をダウンロードし、インストールしてください。
+
 ■サンプル
