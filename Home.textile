@@ -3,5 +3,14 @@ android端末接続
 　　Android_SDK_Manager
 　　　　→　installer_r24.4.1-windows
 　　→　android-studio-ide-171.4443003-windows
+※問題点
+Android SDK エミュレータで 「Open HAX device failed」エラーが発生した。
+エラー情報：
+13:36	Emulator: Open the vm device error:\\.\hax_vm00, ec:2
+13:36	Emulator: Failed to open vm 0
+13:36	Emulator: Failed to create HAX VM
+13:36	Emulator: No accelerator found.
+13:36	Emulator: failed to initialize HAX: Invalid argument
 
+対応
 ■サンプル
