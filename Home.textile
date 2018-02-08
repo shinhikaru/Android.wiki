@@ -44,9 +44,7 @@ app→res→layout→activity_main.xml
     </RelativeLayout>
 </android.support.constraint.ConstraintLayout>
 
-
 app→mainfests→AndroidManifest.xml
-
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="leonbase.com.android">
@@ -75,7 +73,6 @@ WebView
 app→java→leonbase.com.android→MainActivity
 
 package leonbase.com.android;
-
 import android.os.Bundle;
 import android.support.annotation.NonNull;
 import android.support.design.widget.BottomNavigationView;
@@ -90,18 +87,13 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-
         //レイアウトで指定したWebViewのIDを指定する。
         WebView  myWebView = (WebView)findViewById(R.id.webView1);
-
         //リンクをタップしたときに標準ブラウザを起動させない
         myWebView.setWebViewClient(new WebViewClient());
-
         //最初にgoogleのページを表示する。
         myWebView.loadUrl("www.google.co.jp");
-
         //jacascriptを許可する
         myWebView.getSettings().setJavaScriptEnabled(true);
     }
-
 }
